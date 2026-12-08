@@ -88,8 +88,13 @@
         "PyTorch"
       ],
       "githubUrl": "https://github.com/m-ahmad-amin/cuhk-x-small-model",
+      "liveUrl": "https://caresense-har.netlify.app/",
       "coverImage": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1789941926/portfolio_thumb_o6oqe6.jpg",
       "previewImages": [
+        {
+          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1796487914/Group_11_2_foec78.png",
+          "size": "large"
+        },
         {
           "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1789941926/portfolio_thumb_o6oqe6.jpg",
           "size": "large"
