@@ -1,55 +1,21 @@
 {
   "experience": [
     {
-      "id": "Full-Stack-Development-Intern",
-      "title": "Full-Stack Development Intern",
-      "company": "Cue for habit",
-      "subtitle": "Full-Stack Development",
-      "description": "Developing full-stack features for a Digital Activity Tracker converting screen-time data into behavioral insights, encouraging mindful screen use and integrating LLM-based APIs to power adaptive task reprioritization.",
-      "date": "July 2026 - Present",
-      "bullets": [
-        "Developing full-stack features for a Digital Activity Tracker that analyzes screen-time patterns and converts usage data into actionable behavioral insights.",
-        "Integrating LLM-based APIs to enable adaptive task prioritization and personalized recommendations for users.",
-        "Designing and implementing RESTful APIs for reminder scheduling, activity logging, streak management, and user progress tracking.",
-        "Building and optimizing MongoDB-backed data models to support real-time activity updates and efficient state management.",
-        "Collaborating on end-to-end application development, including backend services, database integration, and AI-powered feature implementation."
-      ],
-      "techStack": [
-        "React Native",
-        "Express.js",
-        "MongoDB",
-        "Mongoose",
-        "Node.js",
-        "Supabase"
-      ],
-      "coverImage": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1785785148/linkedin-mockup-trio_ceraph.png",
-      "previewImages": [
-        {
-          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1785785148/linkedin-mockup-trio_ceraph.png",
-          "size": "large"
-        },
-        {
-          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1785785306/c__Users_7mahm_AppData_Roaming_Cursor_User_workspaceStorage_empty-window_images_image-ffc942ee-d7c8-4ed3-b747-4e770b813450_m1x6q7.png",
-          "size": "small"
-        }
-      ],
-      "tag": "Development Experience"
-    },
-    {
       "id": "ai-research-assistant",
       "title": "AI Research Assistant",
       "company": "NUST SEECS",
       "subtitle": "Research Assistant - Fernwise",
-      "description": "Conducting research on efficient deep learning models for real-time image classification on resource-constrained mobile devices, targeting agricultural applications in Pakistan.",
+      "description": "Investigated adaptive inference and model compression techniques to improve compute efficiency and enable deep learning deployment on resource-constrained edge devices. Developed lightweight vision models, dynamic early-exit architectures, and INT8 deployment pipelines for agricultural disease and pest detection.",
       "date": "July 2026 - Present",
       "bullets": [
-        "Conducting research on efficient deep learning models for real-time image classification (computer vision) on resource-constrained mobile devices, targeting agricultural applications in Pakistan",
-        "Evaluating lightweight architectures for deployment on low-end hardware under real-world field conditions",
-        "Built responsive React + Tailwind UI with clear debate state transitions",
-        "Deployed frontend and backend with continuous iteration based on playtesting",
-        "Efficient deep learning models for real-time image classification for crop-disease and pest detection with the accuracy of around 85%",
-        "Lightweight architectures for deployment on low-end hardware under low constraints of around 500KB memory",
-        "Ful-Stack React Native app so it can be used on smart phones"
+        "Investigated adaptive inference and compute-accuracy trade-offs for edge AI.",
+        "Developed a confidence-gated early-exit architecture using PyTorch.",
+        "Achieved 96.28% accuracy against 96.74% full-depth accuracy in disease detection.",
+        "Achieved a 28.5% early-exit rate, saving approximately 16.3% computation.",
+        "Designed PestTinyNet-96, a custom lightweight pest-classification model.",
+        "Applied knowledge distillation from YOLOv8n, achieving a 0.5 MB model (~32× smaller).",
+        "Explored INT8 quantization and deployment feasibility through ESP32-S3 simulation.",
+        "Developed an offline React Native + ONNX Android application for low-connectivity field deployment."
       ],
       "techStack": [
         "Python",
@@ -71,6 +37,48 @@
         },
         {
           "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1785785885/linkedin_pest_results_zfyahj.png",
+          "size": "large"
+        }
+      ],
+      "tag": "Research Experience"
+    },
+    {
+      "id": "ai-research",
+      "title": "Probabilistic Tropical Cyclone Rapid Intensification (TC PRIMED)",
+      "subtitle": "AI Research",
+      "description": "Conducted a research study investigating the predictive value of satellite imagery for probabilistic tropical cyclone rapid-intensification forecasting using NOAA's TC PRIMED dataset. Developed and evaluated multiple deep learning and machine learning architectures to assess the contribution of visual and meteorological features, with emphasis on evaluation robustness, probability calibration, and reproducibility.",
+      "date": "2026",
+      "bullets": [
+        "Processed 33,000+ NOAA TC PRIMED samples (2017–2024) for 24-hour rapid-intensification forecasting.",
+        "Built a PyTorch pipeline comparing tabular MLP, satellite CNN, gated fusion, and GBM baselines.",
+        "Analyzed class weighting, probability calibration, and storm-clustered uncertainty in model evaluation.",
+        "Evaluated models using season-held-out splits, Brier Skill Score, ROC-AUC, and reliability diagrams.",
+        "Found no significant fusion improvement over MLP under matched training (ΔBSS = +0.03; CI includes zero)."
+      ],
+      "techStack": [
+        "Python",
+        "PyTorch",
+        "Deep Learning",
+        "Convolutional Neural Networks",
+        "Multimodal Learning",
+        "Feature Fusion",
+        "Gradient Boosting",
+        "Probability Calibration",
+        "Satellite Image Analysis",
+        "Time-Series Forecasting"
+      ],
+      "coverImage": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1796753243/Group_11_4_as41mo.png",
+      "previewImages": [
+        {
+          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1796753252/Screenshot_2026-12-08_230526_lzlyv5.png",
+          "size": "large"
+        },
+        {
+          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1796753250/Screenshot_2026-12-08_230509_hkhoa1.png",
+          "size": "large"
+        },
+        {
+          "src": "https://res.cloudinary.com/dzzrxqiho/image/upload/v1796753243/Group_11_4_as41mo.png",
           "size": "large"
         }
       ],
